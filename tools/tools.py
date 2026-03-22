@@ -3,6 +3,7 @@ from typing import List, Dict, Any
 import operator
 import yfinance as yf # Import yfinance for fetching stock data
 
+
 # --- Functions decorated with @tool ---
 # These functions are exposed to LLMs that have been bound to 'tools'.
 # They serve as specific capabilities that agents can invoke.
